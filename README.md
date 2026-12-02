@@ -4,3 +4,5 @@
 Двигай ползунок — солнце встаёт, стрелки идут, вечером в окнах зажигается свет.
 
 **Играть:** https://fatimaabdumagitova-tech.github.io/den-po-chasam/
+
+**Telegram-канал:** https://t.me/dlya_nachalnih_klassov
